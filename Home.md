@@ -13,6 +13,7 @@ K4-Systems is a plugin that enhances the server with features such as a playtime
 * **LevelRanks Database Support:** Supported for old web panels.
 * **Custom Web Panels:** Designed by third-party authors; appreciation for their contributions.
 * **Admin Commands:** Modify ranks using commands such as `@all`, `@t`, `@ct`, `@alive`, with support for targeting by name.
+* **Player Commands:** Usefull commands for your player such as !admins with permission based admin name coloring and so
 * **Full Free-For-All (FFA) Mode Support**
 * **Continuously Growing Feature List:** Regularly updated and maintained to expand functionalities.
 * **Optimized for High Player Load:** Performance tailored to handle heavy player traffic and maintain stability.
