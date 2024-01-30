@@ -18,3 +18,8 @@ K4-Systems is a plugin that enhances the server with features such as a playtime
 * **Optimized for High Player Load:** Performance tailored to handle heavy player traffic and maintain stability.
 * **Full MySQL Store Mechanism:** Utilizes a complete MySQL storage system for efficient and reliable data management.
 * **Online Admin Listing:** Let your players list online admins. You can set colors for each admin rank separately In the list.
+
+# Dependencies​
+To use this server addon, you'll need the following dependencies installed:
+* **[CounterStrikeSharp](https://github.com/roflmuffin/CounterStrikeSharp/releases):** CounterStrikeSharp allows you to write server plugins in C# for Counter-Strike 2/Source2/CS2
+* **MySQL Database (Version 5.2 or higher):** This project requires a MySQL database to store and manage data. You can host your own MySQL server or use a third-party hosting service. Make sure it's at least version 5.2 or higher.
