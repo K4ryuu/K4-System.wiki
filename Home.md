@@ -46,3 +46,16 @@ Before you begin, ensure you have the following prerequisites:
 * **Download the Addon:** Download the updated version from [GitHub Releases Page](https://github.com/K4ryuu/K4-System/releases). Choose the latest release version.
 * **Replace the files:** Replace the content of the `counterstrikesharp/plugins/{plugin_name}` library with the downloaded ones. Make sure you update the translations too if there is any, because it may have changed. After the replace, if you have `hotReload` enabled on your sever (can be managed at `counterstrikesharp/configs/core.json`) the server is going to reload the plugin instantly on your server, but that may cause problems and duplicated commands, so I advise to disable that function and restart your server after you update a plugin.
 * **Update configs:** When the plugin loads and you see a message about the config is being outdated, you should rename the old configs to the current name + ".old". Let the plugin generate a new config file and copy your old values to that. Like this you will have to new config properties without anything missing and you don't have to remake your config.
+
+## Permissions
+
+* **@k4system/vip/points-multiplier** VIP Point Multiplier Permission
+* **@k4system/admin** All K4 Admin Commands
+
+## Commands
+The commands, that are not listed here, can be managed through the config file.
+
+* **css_givepoints** (Admin/Server) > Give points to a player
+* **css_removepoints** (Admin/Server) > Remove points from a player
+* **css_setpoints** (Admin/Server) > Sets points a player
+* **css_resetrank** (Admin/Server) > Reset rank data for a player
