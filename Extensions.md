@@ -16,3 +16,24 @@ Here is the list, which I approve and suggest to use in order to extend K4-Syste
 
 * [sdg12321](https://github.com/sdg12321): [This is a simple website that displays information from the K4-System and CS2-SimpleAdmin plugin database. MultiServer support.](https://github.com/sdg12321/K4-System-Website)
 * [PorcusorulMagic](https://github.com/PorcusorulMagic): [A website which connects to mysql stats from K4-System plugin.](https://github.com/PorcusorulMagic/K4-System-Time-Played-Website)
+
+## Create Addons
+
+Creating addons to K4-System is pretty easy. You can find some usefull information here for that.
+
+### How to manipulate K4 data
+For the commands, you can use @t, @ct, @all, @alive and #userid in order to properly target a user.
+
+* **Give Points to Players:** Server.ExecuteCommand($"css_givepoints #{player.UserId} 10");
+* **Remove Points from Players:** Server.ExecuteCommand($"css_removepoints #{player.UserId} 10");
+* **Remove Points from Players:** Server.ExecuteCommand($"css_removepoints #{player.UserId} 10");
+* **Reset rank data for Players:** Server.ExecuteCommand($"css_resetrank #{player.UserId}");
+* **Check if K4-System is installed:**
+```c#
+string? path = Directory.GetParent(ModuleDirectory)?.FullName;
+if (!Directory.Exists(path + "/K4-System"))
+{
+	base.Logger.LogCritical("Plugin load has been terminated due to a missing dependency. Please install K4-System and try again.");
+	return;
+}
+```
