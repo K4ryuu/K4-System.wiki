@@ -12,7 +12,7 @@ K4-Systems is a plugin that enhances the server with features such as a playtime
 * **Scoreboard Ranks:** Points by rank points or permissions such as flags, groups or custom overrides
 * **LevelRanks Database Support:** Supported for old web panels.
 * **Custom Web Panels:** Designed by third-party authors; appreciation for their contributions.
-* **Admin Commands:** Modify ranks using commands such as @all, @t, @ct, @alive, with support for targeting by name and SteamID.
+* **Admin Commands:** Modify ranks using commands such as `@all`, `@t`, `@ct`, `@alive`, with support for targeting by name.
 * **Full Free-For-All (FFA) Mode Support**
 * **Continuously Growing Feature List:** Regularly updated and maintained to expand functionalities.
 * **Optimized for High Player Load:** Performance tailored to handle heavy player traffic and maintain stability.
@@ -29,3 +29,19 @@ Follow these steps in order to properly install the addon to your gameserver.
 
 ## Prerequisites
 Before you begin, ensure you have the following prerequisites:
+
+* A working CS2 (Counter-Strike 2) server.
+* CounterStrikeSharp is up to date and is running on your server.
+* A compatible MySQL database (Version 5.2 or higher) set up and configured properly.
+
+## Installation
+
+* **Download the Addon:** Start by downloading the addon from the [GitHub Releases Page](https://github.com/K4ryuu/K4-System/releases). Choose the latest release version.
+* **Extract the Addon:** After downloading, extract the contents of the addon to the `counterstrikesharp/plugins` directory on your server. Inside the plugins folder, you should have a folder named exactly as the project dll. From the releases, you find it pre zipped with the correct name already.
+* **Configuration:** The config is being generated after the first start of the plugin, to `counterstrikesharp/configs/plugins/{plugin_name}/` folder. You have to setup the database connection by adding your details to the config. After you edit the config you have to restart the server or reload the plugin always.
+* **Permissions:** You can set the permissions as you need in the `counterstrikesharp/configs/admins.json`
+
+## Update
+* **Download the Addon:** Download the updated version from [GitHub Releases Page](https://github.com/K4ryuu/K4-System/releases). Choose the latest release version.
+* **Replace the files:** Replace the content of the `counterstrikesharp/plugins/{plugin_name}` library with the downloaded ones. Make sure you update the translations too if there is any, because it may have changed. After the replace, if you have `hotReload` enabled on your sever (can be managed at `counterstrikesharp/configs/core.json`) the server is going to reload the plugin instantly on your server, but that may cause problems and duplicated commands, so I advise to disable that function and restart your server after you update a plugin.
+* **Update configs:** When the plugin loads and you see a message about the config is being outdated, you should rename the old configs to the current name + ".old". Let the plugin generate a new config file and copy your old values to that. Like this you will have to new config properties without anything missing and you don't have to remake your config.
