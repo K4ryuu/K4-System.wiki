@@ -91,3 +91,6 @@ Possible values: `float`
 ### dynamic-death-points-min-multiplier
 Possible values: `float`
 > When `dynamic-death-points` is `true` this will be the minmultiplier for a point change. When a high pointed kills a low pointed this wont let them lose less points than the death point * min-multiplier
+
+## PointSettings
+Here you can set the point changes for any event supported by K4-System. If you set a value to 0, the points for that event is going to be disabled totally.
