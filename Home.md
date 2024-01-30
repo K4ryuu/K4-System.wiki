@@ -46,3 +46,11 @@ Before you begin, ensure you have the following prerequisites:
 * **Download the Addon:** Download the updated version from [GitHub Releases Page](https://github.com/K4ryuu/K4-System/releases). Choose the latest release version.
 * **Replace the files:** Replace the content of the `counterstrikesharp/plugins/{plugin_name}` library with the downloaded ones. Make sure you update the translations too if there is any, because it may have changed. After the replace, if you have `hotReload` enabled on your sever (can be managed at `counterstrikesharp/configs/core.json`) the server is going to reload the plugin instantly on your server, but that may cause problems and duplicated commands, so I advise to disable that function and restart your server after you update a plugin.
 * **Update configs:** When the plugin loads and you see a message about the config is being outdated, you should rename the old configs to the current name + ".old". Let the plugin generate a new config file and copy your old values to that. Like this you will have to new config properties without anything missing and you don't have to remake your config.
+
+# Settings
+Settings for the plugin, which are located at `counterstrikesharp/configs/plugins/{plugin_name}/`. After the desired changes are made, you have to restart the server to apply them.
+
+## GeneralSettings
+
+### spawn-message
+Let's you decide whether or not to print a message at spawn for every player, to let them know about !k4 command, to see every available K4 based commands.
