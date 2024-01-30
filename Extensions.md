@@ -22,12 +22,12 @@ Here is the list, which I approve and suggest to use in order to extend K4-Syste
 Creating addons to K4-System is pretty easy. You can find some usefull information here for that.
 
 ### How to manipulate K4 data
-For the commands, you can use @t, @ct, @all, @alive and #userid in order to properly target a user.
+For the commands, you can use `@t`, `@ct`, `@all`, `@alive` and `#{userId}` in order to properly target a user.
 
-* **Give Points to Players:** Server.ExecuteCommand($"css_givepoints #{player.UserId} 10");
-* **Remove Points from Players:** Server.ExecuteCommand($"css_removepoints #{player.UserId} 10");
-* **Remove Points from Players:** Server.ExecuteCommand($"css_removepoints #{player.UserId} 10");
-* **Reset rank data for Players:** Server.ExecuteCommand($"css_resetrank #{player.UserId}");
+* **Give Points to Players:** `Server.ExecuteCommand($"css_givepoints #{player.UserId} 10");`
+* **Remove Points from Players:** `Server.ExecuteCommand($"css_removepoints #{player.UserId} 10");`
+* **Remove Points from Players:** `Server.ExecuteCommand($"css_removepoints #{player.UserId} 10");`
+* **Reset rank data for Players:** `Server.ExecuteCommand($"css_resetrank #{player.UserId}");`
 * **Check if K4-System is installed:**
 ```c#
 string? path = Directory.GetParent(ModuleDirectory)?.FullName;
