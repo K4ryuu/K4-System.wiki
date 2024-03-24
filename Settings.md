@@ -33,7 +33,7 @@ Possible values: `true`/`false`
 
 ### table-purge-days
 Possible values: `int`
-> Number of days to delete inactive players from database after. To disable the auto purge set it to 0 or -1.
+> Number of days to delete inactive players from database after. To disable the auto purge set it to `0` or `-1`.
 
 ### admin-settings
 Possible values: `List<AdminSettingsEntry>`
