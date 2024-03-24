@@ -31,6 +31,10 @@ Possible values: `true`/`false`
 Possible values: `true`/`false`
 > Enable / Disable Free-For-All mode, which counts TeamKill as a Kill instead of TeamKill.
 
+### table-purge-days
+Possible values: `int`
+> Number of days to delete inactive players from database after. To disable the auto purge set it to 0 or -1.
+
 ### admin-settings
 Possible values: `List<AdminSettingsEntry>`
 > Create entries for admin permissions by flag/group/override to let them have custom ClanTag on the scoreboard and let them be listed in the !admins menu with a custom color. If you don't set the ListColor, that permission wont be shown in the !admins list, but you can assign custom ClanTag. If you don't add ClanTag, but set the ListColor, the admin is listen in !admins, but having no ClanTag on scoreboard. If you don't want to set a value, simply do not add it to the entry.
@@ -52,6 +56,14 @@ Possible values: `string`
 ## RankSettings
 Settings for Rank Module. Only used if `module_ranks` is `true`.
 
+### start-points
+Possible values: `int`
+> Define the starting points for new players.
+
+### country-tag-before-rank
+Possible values: `true`/`false`
+> Enable / Disable clantag two digit country tags before the rank name. You have to enable `scoreboard-clantags` to use this setting.
+
 ### points-for-bots
 Possible values: `true`/`false`
 > Enable / Disable rank point modifications for taking actions with bots.
@@ -68,9 +80,16 @@ Possible values: `true`/`false`
 Possible values: `int`
 > The minimum amount of real player (bots are not counted) in order to allow point modifications.
 
-### scoreboard-ranks
+### scoreboard-clantags
 Possible values: `true`/`false`
 > Allow the plugin to change scoreboard clantags depending on the player's rank or `admin-settings`.
+
+### scoreboard-ranks
+Possible values: `0`/`1`/`2`
+> Scoreboard matchmaking rank. To use this feature you have to disable to follow the guidelines in `configs/core.cfg`
+> 0 - Disabled
+> 1 - Premier Points
+> 2 - Matchmaking Ranks (You have to have to copy official ranks into your rank configs)
 
 ### scoreboard-score-sync
 Possible values: `true`/`false`
