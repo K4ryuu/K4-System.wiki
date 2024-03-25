@@ -85,11 +85,8 @@ Possible values: `true`/`false`
 > Allow the plugin to change scoreboard clantags depending on the player's rank or `admin-settings`.
 
 ### scoreboard-ranks
-Possible values: `0`/`1`/`2`
+Possible values: `0 - Disabled`/`1 - Prime Points`/`2 - Matchmaking Ranks`
 > Scoreboard matchmaking rank. To use this feature you have to disable to follow the guidelines in `configs/core.cfg`
-> 0 - Disabled
-> 1 - Premier Points
-> 2 - Matchmaking Ranks (You have to have to copy official ranks into your rank configs)
 
 ### scoreboard-score-sync
 Possible values: `true`/`false`
