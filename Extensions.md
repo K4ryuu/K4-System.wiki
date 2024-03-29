@@ -14,6 +14,8 @@ Here is the list, which I approve and suggest to use in order to extend K4-Syste
 
 ### Webpanels
 
+Any LVLRanks webpanel can be used to display the statistics on your website, if you enable the lvlranks compatibility and set the required table name (if the default is not suits you). Other than that you can use the following webpanels, which are made for the plugin.
+
 * [sdg12321](https://github.com/sdg12321): [This is a simple website that displays information from the K4-System and CS2-SimpleAdmin plugin database. MultiServer support.](https://github.com/sdg12321/K4-System-Website)
 * [PorcusorulMagic](https://github.com/PorcusorulMagic): [A website which connects to mysql stats from K4-System plugin.](https://github.com/PorcusorulMagic/K4-System-Time-Played-Website)
 
