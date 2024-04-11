@@ -61,6 +61,6 @@ The commands, that are not listed here, can be managed through the config file.
 * **css_givepoints** (Admin/Server) > Give points to a player
 * **css_removepoints** (Admin/Server) > Remove points from a player
 * **css_setpoints** (Admin/Server) > Sets points a player
-* **css_resetrank** (Admin/Server) > Reset rank data for a player
+* **css_resetdata** (Admin/Server) > Reset rank data for a player
 * **css_toggletag** (Player) > Toggle permission based clantag from being visible on the scoreboard.
 * **css_togglepointmsg** (Player) > Toggle point modification messages in chat.
