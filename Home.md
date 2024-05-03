@@ -43,6 +43,7 @@ Before you begin, ensure you have the following prerequisites:
 * **Extract the Addon:** After downloading, extract the contents of the addon to the `counterstrikesharp/plugins` directory on your server. Inside the plugins folder, you should have a folder named exactly as the project dll. From the releases, you find it pre zipped with the correct name already.
 * **Configuration:** The config is being generated after the first start of the plugin, to `counterstrikesharp/configs/plugins/{plugin_name}/` folder. You have to setup the database connection by adding your details to the config. After you edit the config you have to restart the server or reload the plugin always.
 * **Permissions:** You can set the permissions as you need in the `counterstrikesharp/configs/admins.json`
+* **CountryTags:** Optionally if you want to use country based clantags, download the latest GeoLite2-Country.mmdb from https://github.com/P3TERX/GeoLite.mmdb/releases and put it to the plugin's folder, then reload the plugin or restart server.
 
 ## Updating
 * **Download the Addon:** Download the updated version from [GitHub Releases Page](https://github.com/K4ryuu/K4-System/releases). Choose the latest release version.
